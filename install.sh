@@ -26,7 +26,7 @@ echo
 
 # 2) Karabiner 설정 파일 복사
 KARABINER_DIR="$HOME/.config/karabiner/assets/complex_modifications"
-echo "▶ 키보드(한/영 + Ctrl) 설정 파일을 Karabiner 폴더로 복사합니다..."
+echo "▶ 키보드(Ctrl 단축키) 설정 파일을 Karabiner 폴더로 복사합니다..."
 if [[ ! -d "$HOME/.config/karabiner" ]]; then
   echo "  ⚠️  Karabiner-Elements 가 설치되어 있지 않은 것 같습니다."
   echo "     먼저 https://karabiner-elements.pqrq.org/ 에서 설치 후 다시 실행하세요."
@@ -36,7 +36,7 @@ else
   cp "$SCRIPT_DIR/karabiner/win-like-keyboard.json" "$KARABINER_DIR/"
   echo "  ✅ 복사 완료: $KARABINER_DIR/win-like-keyboard.json"
   echo "     이제 Karabiner-Elements 앱 → Complex Modifications → Add rule 에서"
-  echo "     '한/영 전환'과 'Ctrl 단축키' 규칙을 Enable 하세요."
+  echo "     'Ctrl 단축키' 규칙을 Enable 하세요. (한/영은 맥 기본 Caps Lock 사용)"
 fi
 echo
 

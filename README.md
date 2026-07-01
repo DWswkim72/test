@@ -33,7 +33,7 @@ bash scripts/revert-scroll.sh     # 맥 기본값(내추럴 스크롤 켜짐)
 
 - **로그아웃 후 재로그인 또는 재시동** 하면 완전히 적용됩니다.
 
-## 2. 한/영 전환 + Ctrl 단축키 (Karabiner-Elements)
+## 2. Ctrl 단축키 (Karabiner-Elements)
 
 키보드 리매핑은 무료 앱 **Karabiner-Elements** 가 필요합니다.
 
@@ -42,17 +42,16 @@ bash scripts/revert-scroll.sh     # 맥 기본값(내추럴 스크롤 켜짐)
    (수동: `karabiner/win-like-keyboard.json` 을
    `~/.config/karabiner/assets/complex_modifications/` 에 복사)
 3. **Karabiner-Elements 앱 → Complex Modifications → Add rule** 에서
-   아래 두 규칙을 **Enable** 하세요.
+   아래 규칙을 **Enable** 하세요.
 
 포함된 규칙:
 
 | 규칙 | 동작 |
 |------|------|
-| **오른쪽 Command = 한/영** | 오른쪽 ⌘ 키를 탭하면 한/영 전환. 누른 채 다른 키와 조합하면 원래 Command 로 동작 |
 | **Ctrl 단축키 윈도우처럼** | `Ctrl+C/V/X/A/Z/S/F/N/O/P/W/T/R/L`, `Ctrl+Y`(다시실행) 를 윈도우처럼 사용. **터미널 앱에서는 원래 Ctrl 유지**(Ctrl+C = 중단) |
 
-> 한/영 전환이 반대로 나오면 오른쪽 ⌘ 를 한 번 더 탭하면 동기화됩니다.
-> Caps Lock 으로 전환하는 맥 기본 방식이 더 편하다면 이 규칙은 켜지 않아도 됩니다.
+> **한/영 전환은 맥 기본 방식(Caps Lock 탭)** 을 씁니다.
+> 별도 규칙을 넣지 않습니다.
 
 ### (참고) Ctrl 과 Command 를 통째로 바꾸고 싶다면
 Karabiner 없이 맥 기본 기능으로:

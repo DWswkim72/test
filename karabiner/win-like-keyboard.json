@@ -1,41 +1,6 @@
 {
-  "title": "윈도우 사용자용 (한/영 + Ctrl 단축키)",
+  "title": "윈도우 사용자용 (Ctrl 단축키)",
   "rules": [
-    {
-      "description": "오른쪽 Command 키 = 한/영 전환 (탭하면 전환, 누른 채 조합하면 Command 유지)",
-      "manipulators": [
-        {
-          "type": "basic",
-          "from": {
-            "key_code": "right_command",
-            "modifiers": { "optional": ["any"] }
-          },
-          "to": [{ "key_code": "right_command" }],
-          "to_if_alone": [
-            { "set_variable": { "name": "lang_ko", "value": 1 } },
-            { "select_input_source": { "language": "^ko$" } }
-          ],
-          "conditions": [
-            { "type": "variable_if", "name": "lang_ko", "value": 0 }
-          ]
-        },
-        {
-          "type": "basic",
-          "from": {
-            "key_code": "right_command",
-            "modifiers": { "optional": ["any"] }
-          },
-          "to": [{ "key_code": "right_command" }],
-          "to_if_alone": [
-            { "set_variable": { "name": "lang_ko", "value": 0 } },
-            { "select_input_source": { "language": "^en$" } }
-          ],
-          "conditions": [
-            { "type": "variable_if", "name": "lang_ko", "value": 1 }
-          ]
-        }
-      ]
-    },
     {
       "description": "Ctrl 단축키를 윈도우처럼 (복사/붙여넣기 등). 터미널 앱에서는 원래 Ctrl 유지",
       "manipulators": [
