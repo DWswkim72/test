@@ -15,15 +15,23 @@ bash install.sh
 
 ---
 
-## 1. 스크롤 방향 (윈도우처럼)
+## 1. 스크롤 방향
 
+> **로지텍 등 별도 마우스를 쓴다면 이 설정은 건드리지 마세요.**
+> Logi Options+ 앱이 마우스 스크롤 방향을 따로 제어하기 때문에, 맥 시스템 설정과
+> 겹치면 오히려 헷갈립니다. 마우스 스크롤 방향은 Logi Options+ 에서 조절하세요.
+
+트랙패드만 쓰고 윈도우 방향으로 바꾸고 싶을 때만:
 ```bash
-bash scripts/setup-scroll.sh
+bash scripts/setup-scroll.sh      # 윈도우 방식(내추럴 스크롤 끄기)
 ```
 
-- 맥 기본값인 "내추럴 스크롤"을 꺼서 윈도우와 같은 방향으로 만듭니다.
+맥 기본값으로 되돌리기 (로지텍 사용자 권장):
+```bash
+bash scripts/revert-scroll.sh     # 맥 기본값(내추럴 스크롤 켜짐)
+```
+
 - **로그아웃 후 재로그인 또는 재시동** 하면 완전히 적용됩니다.
-- 트랙패드/마우스 모두 적용됩니다.
 
 ## 2. 한/영 전환 + Ctrl 단축키 (Karabiner-Elements)
 
@@ -81,7 +89,8 @@ sudo cp /etc/hosts.backup.<날짜시간> /etc/hosts
 
 ```
 install.sh                     # 전체 한 번에 실행
-scripts/setup-scroll.sh        # 스크롤 방향
+scripts/setup-scroll.sh        # 스크롤 방향 (윈도우식으로)
+scripts/revert-scroll.sh       # 스크롤 방향 되돌리기 (맥 기본값 / 로지텍 사용자)
 scripts/install-hosts.sh       # /etc/hosts 적용 (백업 포함)
 karabiner/win-like-keyboard.json  # 한/영 + Ctrl 단축키 규칙
 hosts/danawa-hosts.txt         # 적용할 hosts 항목

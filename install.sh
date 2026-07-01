@@ -14,7 +14,14 @@ echo "=================================================="
 echo
 
 # 1) 스크롤
-bash "$SCRIPT_DIR/scripts/setup-scroll.sh"
+echo "▶ 스크롤 방향 설정"
+echo "  로지텍 등 별도 마우스 소프트웨어(Logi Options+)를 쓰면 여기서 건드리지 않는 게 좋습니다."
+read -r -p "  맥 자체 스크롤을 윈도우 방식으로 바꿀까요? (y/N, 기본은 건너뜀) " scr
+if [[ "${scr:-}" =~ ^[Yy]$ ]]; then
+  bash "$SCRIPT_DIR/scripts/setup-scroll.sh"
+else
+  echo "  건너뜁니다. (되돌리려면:  bash scripts/revert-scroll.sh)"
+fi
 echo
 
 # 2) Karabiner 설정 파일 복사
