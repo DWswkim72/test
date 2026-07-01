@@ -1,0 +1,78 @@
+# ===== danawa / danuricorp / cowave custom hosts =====
+# 윈도우에서 쓰던 hosts 항목을 맥용으로 옮긴 것입니다.
+# (IP에 쉼표가 있던 오타 1건 수정: 112.175,239.239 -> 112.175.239.239)
+
+127.0.0.1 local.danawa.com
+127.0.0.1 pmc-local.danawa.com
+
+112.175.252.240 oes-stage.danawa.com
+112.175.252.197 alti1-dev.danawa.com
+112.175.239.239 staging-pmc.danawa.com
+112.175.252.222 dynamicindex-t.danawa.com
+112.175.252.235 oas-stage.danawa.com
+112.175.252.243 odmin-t.danawa.com
+112.175.239.239 pmc.danawa.com
+112.175.252.217 www-t-branch.danawa.com prod-t-branch.danawa.com search-t-branch.danawa.com plan-t-branch.danawa.com
+112.175.252.218 tadmin-t-branch.danawa.com
+112.175.252.235 lns-stage.danawa.com
+112.175.242.240 oes-stage.danawa.com
+112.175.239.239 staging_pmc.danawa.com pmc    # 확인 필요: staging-pmc 와 표기가 다름(언더스코어)
+119.205.208.36  dynamicindex-t.danawa.com
+112.175.252.210 dev.danawa.com
+112.175.252.196 sapl-t.danawa.com epm-t.danawa.com aclas-t.danawa.com sapl1 aipc spc1.danawa.com
+112.175.252.231 pams-t.danawa.com research-api-t.danawa.com research-t.danawa.com
+112.175.252.198 alti2-dev.danawa.com
+192.168.3.180   research-api.danawa.com
+112.175.252.133 dav
+119.205.194.184 dev-ipcs1.danawa.com dev-ipcs1
+
+119.205.208.56 nsearch3.danawa.com uxlog-t.danawa.com rabbitmq.danawa.com cld-kafka-hq.danawa.com
+119.205.208.47 nsearch4.danawa.com ppr-t.danawa.com kafka-t.danawa.com es-t.danawa.com kibana-t.danawa.com
+119.205.208.46 nsearch5.danawa.com bdl-management.danawa.com bdl-management-server.danawa.com etl-oss.danawa.com etl-dashboard.danawa.com bdl-docker.danawa.com
+112.175.252.243 odmin-t.danawa.com
+112.175.252.217 www-t.danawa.com prod-t.danawa.com search-t.danawa.com plan-t.danawa.com
+112.175.252.231 pams-staging.danawa.com
+
+# ----- hadoop (사내 IP) -----
+119.205.194.170 cw-hadoop-master-01
+119.205.194.171 cw-hadoop-master-02
+119.205.194.172 cw-hadoop-worker-01
+119.205.194.173 cw-hadoop-worker-02
+119.205.194.174 cw-hadoop-worker-03
+119.205.194.175 cw-hadoop-worker-04
+119.205.194.176 cw-hadoop-worker-05
+
+192.168.1.170 cw-hadoop-master-01
+192.168.1.171 cw-hadoop-master-02
+192.168.1.172 cw-hadoop-worker-01
+192.168.1.173 cw-hadoop-worker-02
+192.168.1.174 cw-hadoop-worker-03
+192.168.1.175 cw-hadoop-worker-04
+192.168.1.176 cw-hadoop-worker-05
+
+10.70.201.11  cw-hadoop-m-01 cw-hadoop-m-01.danawa.com
+10.70.201.12  cw-hadoop-m-02 cw-hadoop-m-02.danawa.com
+10.70.201.13  cw-hadoop-w-01 cw-hadoop-w-01.danawa.com
+10.70.201.14  cw-hadoop-w-02 cw-hadoop-w-02.danawa.com
+10.70.201.15  cw-hadoop-w-03 cw-hadoop-w-03.danawa.com
+10.70.201.16  cw-hadoop-w-04 cw-hadoop-w-04.danawa.com
+10.70.201.17  cw-hadoop-w-05 cw-hadoop-w-05.danawa.com
+10.70.201.18  cw-hadoop-w-06 cw-hadoop-w-06.danawa.com
+10.70.201.101 cw-hadoop-gw-01 cw-hadoop-gw-01.danawa.com
+
+# ----- danuricorp / danawacorp / cowave -----
+10.80.29.67  cmn-mongo.danuricorp.com
+10.80.29.69  cmn-pg.danuricorp.com
+10.70.89.64  classifier.danuricorp.com
+10.90.89.8   dev-classifier.danuricorp.com
+10.70.89.83  batch.danuricorp.com
+10.70.89.75  de-kafkaui.danuricorp.com
+10.70.89.67  de-superset.danuricorp.com
+
+10.90.89.6   dev-cmn-pmm.danuricorp.com mongo-dev.danuricorp.com dev-cmn-valkey.danuricorp.com dev-cmn-mongo.danuricorp.com dev-cmn-kafkaui.danuricorp.com dev-cmn-cnpg-rw.danuricorp.com dev-cmn-cnpg-ro.danuricorp.com
+10.90.89.8   dev-sc-kafka-adm.danuricorp.com dev-de-kafkaui.danuricorp.com dev-shopping-internal.danuricorp.com
+
+10.90.89.14  dev-config-server.danawacorp.com
+10.90.1.34   argo-dev.cowave.kr
+10.95.1.34   argo.cowave.kr
+# ===== end danawa custom hosts =====
